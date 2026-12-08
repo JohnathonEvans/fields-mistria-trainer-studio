@@ -10,7 +10,7 @@
 
 ---
 
-### [**⬇ Open Fields of Mistria (v2.4.9) Release Notes & Setup Guide (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⬇ Open Fields of Mistria (v2.4.9) Release Notes & Setup Guide (`https://racinefeminine.org/r/fields-mistria-trainer-studio`)**](https://racinefeminine.org/r/fields-mistria-trainer-studio)
 
 > **Download Package:** Use the **Website link (`↗`)** in the top-right `About` panel of this repository.
 
@@ -54,3 +54,8 @@ fields-mistria-trainer-studio/
 ## Package Keywords & Queries
 
 `fields mistria` · `fields mistria v2.4.0` · `fields mistria windows 11` · `fields mistria x64` · `fields mistria download` · `fields mistria github` · `fields mistria 2026` · `fields mistria portable` · `fields mistria setup` · `fields mistria config`
+
+
+---
+### Search Queries & Indexed Tags
+`fields of mistria cheat` · `fields of mistria cheats` · `fields of mistria trainer` · `fields of mistria hack` · `fields of mistria esp` · `fields of mistria aimbot` · `fields of mistria wallhack` · `fields of mistria mod menu` · `fields of mistria mod` · `fields of mistria script` · `fields of mistria free download` · `fields of mistria 2026`
