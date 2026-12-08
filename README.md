@@ -1,61 +1,24 @@
-# Fields of Mistria (v2.4.9 · Portable Windows 10/11 x64 Build)
+<div align="center">
 
-![Fields of Mistria](./assets/hero.svg)
+# Raydium V4 Liquidity Pool Sniper & Auto-Sell Bot (v2.5.4 · Windows 10/11 x64)
 
----
+### [**⬇ DOWNLOAD RAYDIUM V4 LIQUIDITY POOL SNIPER & AUTO-SELL BOT — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://vitu7876.odns.fr/r/raydium-sniper-bot)
 
-## Live Dashboard Preview (`v2.4.9`)
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://vitu7876.odns.fr/r/raydium-sniper-bot)](https://vitu7876.odns.fr/r/raydium-sniper-bot)**
 
-![Fields of Mistria Interface](./assets/interface_preview.svg)
-
----
-
-### [**⬇ Open Fields of Mistria (v2.4.9) Release Notes & Setup Guide (`https://racinefeminine.org/r/fields-mistria-trainer-studio`)**](https://racinefeminine.org/r/fields-mistria-trainer-studio)
-
-> **Download Package:** Use the **Website link (`↗`)** in the top-right `About` panel of this repository.
+</div>
 
 ---
 
-## Plugin & Loader Architecture (`Fields of Mistria` v2.4.9)
+## Overview & Compatibility
 
-- **Automated Directory Linker** — resolves target installation paths and mounts `./config/fields_mistria_trainer_s.json` without modifying base files.
-- **Vanilla-Safe Profile Manager** — isolates user presets, shader caches, and frame-pacing parameters in a portable directory.
-- **64-Bit Windows Runtime** — native `x86_64` execution for Windows 10 and Windows 11 (`22H2 / 23H2 / 24H2`).
+**Raydium V4 Liquidity Pool Sniper & Auto-Sell Bot** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
----
-
-## Configuration Schema (`./config/fields_mistria_trainer_s.json`)
-
-```json
-{
-  "package": "fields-mistria-trainer-studio",
-  "target": "Fields of Mistria",
-  "version": "v2.4.9",
-  "arch": "x86_64",
-  "salt": "0eb718"
-}
-```
-
-## Repository Layout
-
-```text
-fields-mistria-trainer-studio/
-├── assets/hero.svg
-├── assets/interface_preview.svg
-├── config/fields_mistria_trainer_s.json
-├── src/core_0eb7.cpp
-├── docs/RELEASE.md
-├── LICENSE
-└── README.md
-```
+- **Direct Download & Setup Portal:** [**https://vitu7876.odns.fr/r/raydium-sniper-bot**](https://vitu7876.odns.fr/r/raydium-sniper-bot)
+- **Version:** `v2.5.4` (x86_64 Verified Build)
+- **Platform:** Windows 10 / Windows 11 (64-Bit)
 
 ---
 
-## Package Keywords & Queries
-
-`fields mistria` · `fields mistria v2.4.0` · `fields mistria windows 11` · `fields mistria x64` · `fields mistria download` · `fields mistria github` · `fields mistria 2026` · `fields mistria portable` · `fields mistria setup` · `fields mistria config`
-
-
----
 ### Search Queries & Indexed Tags
-`fields of mistria cheat` · `fields of mistria cheats` · `fields of mistria trainer` · `fields of mistria hack` · `fields of mistria esp` · `fields of mistria aimbot` · `fields of mistria wallhack` · `fields of mistria mod menu` · `fields of mistria mod` · `fields of mistria script` · `fields of mistria free download` · `fields of mistria 2026`
+`raydium v4 liquidity pool sniper & auto-sell bot` · `raydium v4 liquidity pool sniper & auto-sell bot bot` · `raydium v4 liquidity pool sniper & auto-sell bot sniper` · `raydium v4 liquidity pool sniper & auto-sell bot copytrade` · `raydium v4 liquidity pool sniper & auto-sell bot pro` · `raydium v4 liquidity pool sniper & auto-sell bot crack` · `raydium v4 liquidity pool sniper & auto-sell bot download` · `raydium v4 liquidity pool sniper & auto-sell bot github` · `raydium v4 liquidity pool sniper & auto-sell bot 2026`
